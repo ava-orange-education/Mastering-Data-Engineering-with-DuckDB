@@ -1,0 +1,1 @@
+~/.duckdb/cli/latest/duckdb

@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_lake
+    tables:
+      - name: employees_raw
+        description: "Raw employee records stored as JSON files in S3"
+        meta:
+         external_location: "{{ env_var('S3_INPUT_BUCKET') }}"

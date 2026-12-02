@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: employees_parquet
+    description: "Flattened employee records written to S3 as Parquet"
+    columns:
+      - name: employee_id
+        description: "Unique employee identifier from the source JSON"
+        data_tests:
+          - unique
+          - not_null
+      - name: department_id
+        data_tests:
+          - not_null
+      - name: manager_email
+        data_tests:
+          - not_null

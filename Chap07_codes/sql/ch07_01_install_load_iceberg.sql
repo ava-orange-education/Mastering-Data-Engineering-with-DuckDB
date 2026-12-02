@@ -1,0 +1,2 @@
+INSTALL iceberg;
+LOAD iceberg;

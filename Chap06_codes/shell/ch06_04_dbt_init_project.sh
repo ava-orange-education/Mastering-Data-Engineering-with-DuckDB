@@ -1,0 +1,1 @@
+dbt init my_first_dbt_duckdb_project

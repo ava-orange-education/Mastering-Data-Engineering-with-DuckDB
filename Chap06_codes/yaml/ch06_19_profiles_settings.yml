@@ -1,0 +1,3 @@
+settings:
+  memory_limit: "16GB"
+  threads: 8

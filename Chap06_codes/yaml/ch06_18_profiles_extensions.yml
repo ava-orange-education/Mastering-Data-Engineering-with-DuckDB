@@ -1,0 +1,4 @@
+extensions:
+  - httpfs
+  - parquet
+  - json

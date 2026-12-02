@@ -1,0 +1,14 @@
+my_first_dbt_duckdb_project:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../dev.duckdb
+      schema: analytics
+      extensions:
+        - httpfs
+        - parquet
+        - json
+      settings:
+        memory_limit: "16GB"
+        threads: 8

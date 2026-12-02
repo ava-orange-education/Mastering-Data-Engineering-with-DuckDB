@@ -1,0 +1,7 @@
+seeds:
+  my_first_dbt_duckdb_project:
+    +schema: seeds
+    department_lookup:
+      +column_types:
+        department_id: VARCHAR
+        department_name: VARCHAR

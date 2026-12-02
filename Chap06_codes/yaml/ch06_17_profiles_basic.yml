@@ -1,0 +1,8 @@
+my_first_dbt_duckdb_project:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: /tmp/dbt.duckdb
+      external_root: "{{ env_var('S3_OUTPUT_BUCKET') }}"
+      schema: analytics
